@@ -218,3 +218,8 @@ For questions about this hackathon entry:
 ---
 
 **Built for the Coinbase x402 + CDP Hackathon** 🏆
+
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/tipdotmd-tip-md-x402-mcp-server).
+
